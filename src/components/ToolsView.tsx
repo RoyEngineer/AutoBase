@@ -22,8 +22,9 @@ import {
 import { SystemWiringLibrary } from './tools/SystemWiringLibrary';
 import { AdvancedCalculators } from './tools/AdvancedCalculators';
 import { ReferenceCheatSheets } from './tools/ReferenceCheatSheets';
+import { VfdFaultLookup } from './tools/VfdFaultLookup';
 
-type ToolsSubTab = 'calculators' | 'wiring' | 'cheatsheets' | 'decoder';
+type ToolsSubTab = 'calculators' | 'wiring' | 'cheatsheets' | 'faults' | 'decoder';
 
 interface ToolsViewProps {
   catalogModels: CatalogModel[];
@@ -103,20 +104,21 @@ export function ToolsView({
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-4 border-b" style={{ borderColor: 'var(--border-subtle)' }}>
-        <div>
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-4 border-b" style={{ borderColor: 'var(--border-subtle)' }}>
+        <div className="min-w-0">
           <h2 className="text-2xl font-semibold tracking-tight">Công cụ Kỹ sư</h2>
           <p className="text-sm mt-1" style={{ color: 'var(--text-muted)' }}>
-            6 máy tính kỹ thuật · 12 mạch đấu nối · 4 bảng tra nhanh · Giải mã 31 dòng mã hàng
+            6 máy tính kỹ thuật · 12 mạch đấu nối · 4 bảng tra nhanh · Tra mã lỗi VFD · Giải mã 31 dòng mã hàng
           </p>
         </div>
 
-        <div className="inline-flex flex-wrap p-1 rounded-lg border w-fit" style={{ backgroundColor: 'var(--bg-inset)', borderColor: 'var(--border-subtle)' }}>
+        <div className="inline-flex max-w-full overflow-x-auto scrollbar-none p-1 rounded-lg border w-fit shrink-0" style={{ backgroundColor: 'var(--bg-inset)', borderColor: 'var(--border-subtle)' }}>
           {[
-            { id: 'calculators' as ToolsSubTab, label: 'Máy tính kỹ thuật' },
+            { id: 'calculators' as ToolsSubTab, label: 'Máy tính' },
             { id: 'wiring' as ToolsSubTab, label: 'Mạch đấu nối' },
-            { id: 'cheatsheets' as ToolsSubTab, label: 'Bảng tra nhanh' },
-            { id: 'decoder' as ToolsSubTab, label: 'Giải mã mã hàng' },
+            { id: 'cheatsheets' as ToolsSubTab, label: 'Bảng tra' },
+            { id: 'faults' as ToolsSubTab, label: 'Mã lỗi VFD' },
+            { id: 'decoder' as ToolsSubTab, label: 'Giải mã mã' },
           ].map((t) => {
             const active = subTab === t.id;
             return (
@@ -124,7 +126,7 @@ export function ToolsView({
                 key={t.id}
                 type="button"
                 onClick={() => setSubTab(t.id)}
-                className="px-3.5 py-1.5 rounded-md text-xs font-medium cursor-pointer transition-all"
+                className="px-3 py-1.5 rounded-md text-xs font-medium cursor-pointer transition-all whitespace-nowrap shrink-0"
                 style={{
                   backgroundColor: active ? 'var(--bg-surface)' : 'transparent',
                   color: active ? 'var(--text-primary)' : 'var(--text-muted)',
@@ -497,6 +499,9 @@ export function ToolsView({
 
       {/* === TAB 2B: REFERENCE CHEAT SHEETS === */}
       {subTab === 'cheatsheets' && <ReferenceCheatSheets />}
+
+      {/* === TAB 2C: VFD FAULT CODE LOOKUP === */}
+      {subTab === 'faults' && <VfdFaultLookup />}
 
       {/* === TAB 3: PART NUMBER DECODER === */}
       {subTab === 'decoder' && (

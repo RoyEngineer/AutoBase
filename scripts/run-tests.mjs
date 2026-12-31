@@ -736,3 +736,22 @@ test('AutoBase v7.0 Part 1: 12 wiring circuits & 4 engineering cheat sheets', ()
     assert.ok(wiringSrc.includes(`id: '${id}'`), `Missing wiring circuit: ${id}`);
   }
 });
+
+test('AutoBase v7.1 Part 2: VFD Fault Code Lookup (6 major brands & accent-free search)', async () => {
+  assert.ok(
+    fs.existsSync(path.join(ROOT, 'src', 'components', 'tools', 'VfdFaultLookup.tsx')),
+    'Missing VfdFaultLookup.tsx',
+  );
+  const { VFD_FAULT_CODES, VFD_BRANDS, searchVfdFaults } = await loadTsModule('src/data/vfdFaultCodes.ts');
+  assert.ok(VFD_FAULT_CODES.length >= 45, `Expected >=45 fault codes, got ${VFD_FAULT_CODES.length}`);
+  assert.equal(VFD_BRANDS.length, 6);
+  for (const b of VFD_BRANDS) {
+    const cnt = VFD_FAULT_CODES.filter((f) => f.brand === b).length;
+    assert.ok(cnt >= 7, `Expected >=7 fault codes for ${b}, got ${cnt}`);
+  }
+  assert.ok(searchVfdFaults('OCF', 'all', 'all').some((f) => f.brand === 'Schneider'));
+  assert.ok(searchVfdFaults('F30001', 'all', 'all').some((f) => f.brand === 'Siemens'));
+  assert.ok(searchVfdFaults('Err05', 'all', 'all').some((f) => f.brand === 'Inovance'));
+  assert.ok(searchVfdFaults('cham dat', 'all', 'all').length >= 4);
+  assert.ok(searchVfdFaults('STO', 'all', 'all').length >= 3);
+});
