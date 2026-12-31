@@ -898,11 +898,23 @@ export default function App() {
           <span>
             AutoBase · {data.devices.length} chủng loại · {catalogModels.length.toLocaleString('vi-VN')} mẫu mã · {data.brands.length} hãng · {data.glossary.length} thuật ngữ
           </span>
-          <span>
-            {storageMode === 'local-dev'
-              ? 'Tự động lưu cục bộ'
-              : 'Chế độ tĩnh · Xuất JSON để sao lưu'}
-          </span>
+          <div className="flex flex-wrap items-center gap-3">
+            <a
+              href="https://github.com/RoyEngineer/AutoBase"
+              target="_blank"
+              rel="noreferrer"
+              className="font-mono-tech font-medium hover:underline transition-colors"
+              style={{ color: 'var(--text-secondary)' }}
+            >
+              @RoyEngineer
+            </a>
+            <span>·</span>
+            <span>
+              {storageMode === 'local-dev'
+                ? 'Tự động lưu cục bộ'
+                : 'Chế độ tĩnh · Xuất JSON để sao lưu'}
+            </span>
+          </div>
         </div>
       </footer>
 

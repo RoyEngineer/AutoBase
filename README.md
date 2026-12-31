@@ -1,5 +1,7 @@
 # AutoBase — Từ điển Thiết bị Tự động hóa Công nghiệp
 
+Phát triển bởi **[@RoyEngineer](https://github.com/RoyEngineer)** · Repo: [RoyEngineer/AutoBase](https://github.com/RoyEngineer/AutoBase)
+
 Kho từ điển và bộ công cụ kỹ sư tự động hóa công nghiệp (giao diện tiếng Việt, Light & Dark mode, tối ưu Desktop & Mobile).
 
 ## Quy mô hiện tại (v7.1 — Phần 2)
