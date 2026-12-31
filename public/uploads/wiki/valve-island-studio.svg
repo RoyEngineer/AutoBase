@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eef1f5"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metalLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="metalCyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="28%" stop-color="#e2e8f0"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="82%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="metalDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="housingWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dce2ea"/>
+    </linearGradient>
+    <linearGradient id="housingGrey" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f4f6"/>
+      <stop offset="55%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9a3412"/>
+      <stop offset="35%" stop-color="#fb923c"/>
+      <stop offset="60%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+    <linearGradient id="blueAnod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="45%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="260" rx="12" fill="url(#bg)"/>
+  <ellipse cx="180" cy="224" rx="132" ry="14" fill="url(#shadow)"/>
+  
+    <!-- Fieldbus manifold base -->
+    <rect x="52" y="148" width="256" height="44" rx="5" fill="url(#metalLight)" stroke="#475569" stroke-width="1.5"/>
+    <!-- PROFINET / EtherCAT bus node on left -->
+    <rect x="58" y="68" width="54" height="118" rx="5" fill="url(#blueAnod)" stroke="#0c4a6e" stroke-width="1.4"/>
+    <circle cx="76" cy="88" r="3.5" fill="#22c55e"/><circle cx="94" cy="88" r="3.5" fill="#facc15"/>
+    <rect x="70" y="108" width="30" height="22" rx="2" fill="#0f172a"/>
+    <text x="85" y="156" text-anchor="middle" font-size="6.5" font-weight="700" font-family="monospace" fill="#ffffff">PN / IOL</text>
+    <!-- 6 Pneumatic solenoid valve slices -->
+    
+      <rect x="116" y="72" width="26" height="82" rx="3" fill="url(#metalDark)" stroke="#0f172a" stroke-width="1"/>
+      <rect x="121" y="58" width="16" height="16" rx="2" fill="#2563eb" stroke="#1e3a8a" stroke-width="0.9"/>
+      <circle cx="129" cy="92" r="2.2" fill="#facc15"/>
+      <rect x="122" y="114" width="14" height="20" rx="2" fill="#475569"/>
+      <circle cx="129" cy="170" r="6" fill="#0ea5e9" stroke="#0c4a6e" stroke-width="1.2"/>
+    
+      <rect x="146" y="72" width="26" height="82" rx="3" fill="url(#metalDark)" stroke="#0f172a" stroke-width="1"/>
+      <rect x="151" y="58" width="16" height="16" rx="2" fill="#2563eb" stroke="#1e3a8a" stroke-width="0.9"/>
+      <circle cx="159" cy="92" r="2.2" fill="#facc15"/>
+      <rect x="152" y="114" width="14" height="20" rx="2" fill="#475569"/>
+      <circle cx="159" cy="170" r="6" fill="#0ea5e9" stroke="#0c4a6e" stroke-width="1.2"/>
+    
+      <rect x="176" y="72" width="26" height="82" rx="3" fill="url(#metalDark)" stroke="#0f172a" stroke-width="1"/>
+      <rect x="181" y="58" width="16" height="16" rx="2" fill="#2563eb" stroke="#1e3a8a" stroke-width="0.9"/>
+      <circle cx="189" cy="92" r="2.2" fill="#facc15"/>
+      <rect x="182" y="114" width="14" height="20" rx="2" fill="#475569"/>
+      <circle cx="189" cy="170" r="6" fill="#0ea5e9" stroke="#0c4a6e" stroke-width="1.2"/>
+    
+      <rect x="206" y="72" width="26" height="82" rx="3" fill="url(#metalDark)" stroke="#0f172a" stroke-width="1"/>
+      <rect x="211" y="58" width="16" height="16" rx="2" fill="#2563eb" stroke="#1e3a8a" stroke-width="0.9"/>
+      <circle cx="219" cy="92" r="2.2" fill="#facc15"/>
+      <rect x="212" y="114" width="14" height="20" rx="2" fill="#475569"/>
+      <circle cx="219" cy="170" r="6" fill="#0ea5e9" stroke="#0c4a6e" stroke-width="1.2"/>
+    
+      <rect x="236" y="72" width="26" height="82" rx="3" fill="url(#metalDark)" stroke="#0f172a" stroke-width="1"/>
+      <rect x="241" y="58" width="16" height="16" rx="2" fill="#2563eb" stroke="#1e3a8a" stroke-width="0.9"/>
+      <circle cx="249" cy="92" r="2.2" fill="#facc15"/>
+      <rect x="242" y="114" width="14" height="20" rx="2" fill="#475569"/>
+      <circle cx="249" cy="170" r="6" fill="#0ea5e9" stroke="#0c4a6e" stroke-width="1.2"/>
+    
+      <rect x="266" y="72" width="26" height="82" rx="3" fill="url(#metalDark)" stroke="#0f172a" stroke-width="1"/>
+      <rect x="271" y="58" width="16" height="16" rx="2" fill="#2563eb" stroke="#1e3a8a" stroke-width="0.9"/>
+      <circle cx="279" cy="92" r="2.2" fill="#facc15"/>
+      <rect x="272" y="114" width="14" height="20" rx="2" fill="#475569"/>
+      <circle cx="279" cy="170" r="6" fill="#0ea5e9" stroke="#0c4a6e" stroke-width="1.2"/>
+    
+  
+</svg>

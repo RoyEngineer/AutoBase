@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eef1f5"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metalLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="metalCyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="28%" stop-color="#e2e8f0"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="82%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="metalDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="housingWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dce2ea"/>
+    </linearGradient>
+    <linearGradient id="housingGrey" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f4f6"/>
+      <stop offset="55%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9a3412"/>
+      <stop offset="35%" stop-color="#fb923c"/>
+      <stop offset="60%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+    <linearGradient id="blueAnod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="45%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="260" rx="12" fill="url(#bg)"/>
+  <ellipse cx="180" cy="224" rx="112" ry="14" fill="url(#shadow)"/>
+  
+    <!-- DIN-rail digital fiber amplifier -->
+    <rect x="92" y="58" width="54" height="146" rx="5" fill="url(#metalDark)" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="100" y="72" width="38" height="36" rx="3" fill="url(#screen)"/>
+    <text x="119" y="88" text-anchor="middle" font-size="9" font-weight="700" font-family="monospace" fill="#ef4444">4020</text>
+    <text x="119" y="101" text-anchor="middle" font-size="9" font-weight="700" font-family="monospace" fill="#22c55e">1850</text>
+    <rect x="104" y="120" width="12" height="10" rx="2" fill="#475569"/>
+    <rect x="122" y="120" width="12" height="10" rx="2" fill="#475569"/>
+    <circle cx="119" cy="148" r="4" fill="#f97316"/>
+    <!-- Twin fiber cables curving to M4 threaded sensing head -->
+    <path d="M146 164 C210 164 218 118 256 118" stroke="#1e293b" stroke-width="4" fill="none"/>
+    <path d="M146 176 C216 176 226 130 256 130" stroke="#475569" stroke-width="4" fill="none"/>
+    <!-- M4/M6 stainless optical head -->
+    <rect x="252" y="106" width="44" height="34" rx="4" fill="url(#metalCyl)" stroke="#334155" stroke-width="1.2"/>
+    <circle cx="296" cy="118" r="4" fill="#ef4444"/>
+    <line x1="300" y1="118" x2="328" y2="118" stroke="#ef4444" stroke-width="1.8" stroke-dasharray="4 3"/>
+  
+</svg>

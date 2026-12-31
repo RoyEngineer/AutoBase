@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+  <rect width="360" height="260" rx="12" fill="#f7f8fa"/>
+  <ellipse cx="180" cy="226" rx="112" ry="10" fill="#111827" fill-opacity="0.06"/>
+  
+    <!-- Mounting base / feet -->
+    <rect x="92" y="192" width="154" height="14" rx="3" fill="#334155"/>
+    <rect x="86" y="204" width="166" height="10" rx="2" fill="#475569"/>
+    <circle cx="102" cy="209" r="3" fill="#1e293b"/>
+    <circle cx="236" cy="209" r="3" fill="#1e293b"/>
+    <!-- Output shaft (right) -->
+    <rect x="262" y="126" width="44" height="16" rx="2" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <rect x="272" y="123" width="26" height="4" rx="1" fill="#64748b"/>
+    <!-- Front endshield -->
+    <path d="M242 84 L262 96 L262 172 L242 184 Z" fill="#64748b" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Main finned stator housing -->
+    <rect x="110" y="80" width="132" height="108" rx="6" fill="#475569" stroke="#1e293b" stroke-width="2"/>
+    <line x1="114" y1="92" x2="238" y2="92" stroke="#1e293b" stroke-width="2.5"/><line x1="114" y1="102" x2="238" y2="102" stroke="#1e293b" stroke-width="2.5"/><line x1="114" y1="112" x2="238" y2="112" stroke="#1e293b" stroke-width="2.5"/><line x1="114" y1="122" x2="238" y2="122" stroke="#1e293b" stroke-width="2.5"/><line x1="114" y1="132" x2="238" y2="132" stroke="#1e293b" stroke-width="2.5"/><line x1="114" y1="142" x2="238" y2="142" stroke="#1e293b" stroke-width="2.5"/><line x1="114" y1="152" x2="238" y2="152" stroke="#1e293b" stroke-width="2.5"/><line x1="114" y1="162" x2="238" y2="162" stroke="#1e293b" stroke-width="2.5"/><line x1="114" y1="172" x2="238" y2="172" stroke="#1e293b" stroke-width="2.5"/>
+    <!-- Rear fan cowl (TEFC) -->
+    <path d="M110 82 L76 88 Q62 92 62 134 Q62 176 76 180 L110 186 Z" fill="#334155" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="72" y1="100" x2="96" y2="100" stroke="#64748b" stroke-width="2" stroke-linecap="round"/><line x1="72" y1="114" x2="96" y2="114" stroke="#64748b" stroke-width="2" stroke-linecap="round"/><line x1="72" y1="128" x2="96" y2="128" stroke="#64748b" stroke-width="2" stroke-linecap="round"/><line x1="72" y1="142" x2="96" y2="142" stroke="#64748b" stroke-width="2" stroke-linecap="round"/><line x1="72" y1="156" x2="96" y2="156" stroke="#64748b" stroke-width="2" stroke-linecap="round"/><line x1="72" y1="168" x2="96" y2="168" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+    <!-- Top terminal box -->
+    <rect x="148" y="42" width="58" height="38" rx="4" fill="#64748b" stroke="#1e293b" stroke-width="2"/>
+    <rect x="154" y="48" width="46" height="8" rx="2" fill="#94a3b8"/>
+    <circle cx="152" cy="64" r="5" fill="#1e293b"/>
+    <rect x="141" y="61" width="10" height="6" rx="1" fill="#334155"/>
+    <!-- Nameplate badge -->
+    <rect x="148" y="138" width="56" height="26" rx="2" fill="#e2e8f0" stroke="#1e293b" stroke-width="1"/>
+    <text x="176" y="150" text-anchor="middle" font-size="7" font-weight="700" font-family="monospace" fill="#1e293b">IE3 3~ AC</text>
+    <text x="176" y="160" text-anchor="middle" font-size="6.5" font-family="monospace" fill="#475569">400V 50Hz</text>
+  
+</svg>

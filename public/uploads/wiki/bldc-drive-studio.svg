@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eef1f5"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metalLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="metalCyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="28%" stop-color="#e2e8f0"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="82%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="metalDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="housingWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dce2ea"/>
+    </linearGradient>
+    <linearGradient id="housingGrey" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f4f6"/>
+      <stop offset="55%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9a3412"/>
+      <stop offset="35%" stop-color="#fb923c"/>
+      <stop offset="60%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+    <linearGradient id="blueAnod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="45%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="260" rx="12" fill="url(#bg)"/>
+  <ellipse cx="180" cy="224" rx="124" ry="14" fill="url(#shadow)"/>
+  
+    <!-- Compact BLDC controller box -->
+    <rect x="64" y="68" width="92" height="126" rx="6" fill="url(#metalDark)" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="78" y="84" width="64" height="26" rx="3" fill="url(#screen)"/>
+    <text x="110" y="101" text-anchor="middle" font-size="10" font-weight="700" font-family="monospace" fill="#4ade80">3000 RPM</text>
+    <circle cx="110" cy="132" r="11" fill="url(#metalLight)" stroke="#0f172a" stroke-width="1.2"/>
+    <line x1="110" y1="132" x2="117" y2="126" stroke="#dc2626" stroke-width="2"/>
+    <text x="110" y="176" text-anchor="middle" font-size="7" font-family="monospace" fill="#cbd5e1">24/48V BLDC</text>
+    <!-- Cylindrical brushless DC motor -->
+    <rect x="190" y="86" width="92" height="86" rx="10" fill="url(#metalCyl)" stroke="#334155" stroke-width="1.6"/>
+    <rect x="278" y="114" width="34" height="30" rx="3" fill="url(#metalLight)" stroke="#475569" stroke-width="1.2"/>
+    <rect x="200" y="76" width="24" height="12" rx="2" fill="#0f172a"/>
+    <line x1="210" y1="86" x2="210" y2="172" stroke="#475569" stroke-width="1" stroke-opacity="0.4"/>
+    <line x1="264" y1="86" x2="264" y2="172" stroke="#475569" stroke-width="1" stroke-opacity="0.4"/>
+    <path d="M156 140 C172 140 172 128 190 128" stroke="#0284c7" stroke-width="3"/>
+  
+</svg>

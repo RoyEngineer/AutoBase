@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+  <rect width="360" height="260" rx="12" fill="#f7f8fa"/>
+  <ellipse cx="180" cy="226" rx="112" ry="10" fill="#111827" fill-opacity="0.06"/>
+  
+    <!-- Mounting base -->
+    <rect x="124" y="184" width="112" height="24" rx="4" fill="#374151" stroke="#1f2937" stroke-width="2"/>
+    <!-- Main yellow body -->
+    <rect x="116" y="106" width="128" height="82" rx="14" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+    <!-- Curved black optical visor -->
+    <path d="M122 110 C122 52 238 52 238 110 Z" fill="#111827" stroke="#374151" stroke-width="2"/>
+    <path d="M138 98 C144 68 216 68 222 98" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Scanning fan -->
+    <path d="M180 96 L82 40 A110 110 0 0 1 278 40 Z" fill="#ef4444" fill-opacity="0.09" stroke="#ef4444" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <!-- Status LED strip -->
+    <rect x="148" y="138" width="64" height="20" rx="4" fill="#1f2937"/>
+    <circle cx="162" cy="148" r="4" fill="#22c55e"/><circle cx="180" cy="148" r="4" fill="#eab308"/><circle cx="198" cy="148" r="4" fill="#ef4444"/>
+  
+</svg>

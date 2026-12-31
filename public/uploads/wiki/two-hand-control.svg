@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+  <rect width="360" height="260" rx="12" fill="#f7f8fa"/>
+  <ellipse cx="180" cy="226" rx="112" ry="10" fill="#111827" fill-opacity="0.06"/>
+  
+    <!-- Console housing -->
+    <path d="M58 148 L88 94 L272 94 L302 148 L302 198 L58 198 Z" fill="#e5e7eb" stroke="#4b5563" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M64 148 L92 98 L268 98 L296 148 Z" fill="#fde047" stroke="#a16207" stroke-width="1.5"/>
+    <!-- Left shrouded button -->
+    <circle cx="116" cy="126" r="24" fill="#374151"/>
+    <circle cx="116" cy="126" r="16" fill="#111827" stroke="#6b7280" stroke-width="1.5"/>
+    <!-- Right shrouded button -->
+    <circle cx="244" cy="126" r="24" fill="#374151"/>
+    <circle cx="244" cy="126" r="16" fill="#111827" stroke="#6b7280" stroke-width="1.5"/>
+    <!-- Central E-Stop -->
+    <circle cx="180" cy="124" r="18" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5"/>
+    <circle cx="180" cy="120" r="13" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+    <rect x="74" y="162" width="212" height="22" rx="4" fill="#374151"/>
+    <circle cx="96" cy="173" r="3" fill="#22c55e"/><circle cx="112" cy="173" r="3" fill="#eab308"/>
+  
+</svg>

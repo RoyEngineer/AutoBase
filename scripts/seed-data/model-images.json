@@ -1,0 +1,11 @@
+{
+  "byModelCode": {},
+  "bySeriesKey": {
+    "siemens::SIMATIC S7-1200": {
+      "imageUrl": "./uploads/models/siemens-simatic-s7-1200.jpg",
+      "imageAttribution": "Wikimedia Commons · Real Siemens S7-1200 Photo",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Simatic_S7-1200.JPG"
+    }
+  },
+  "byBrandDevice": {}
+}

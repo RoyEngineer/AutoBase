@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+  <rect width="360" height="260" rx="12" fill="#f7f8fa"/>
+  <ellipse cx="180" cy="226" rx="112" ry="10" fill="#111827" fill-opacity="0.06"/>
+  
+    <rect x="112" y="42" width="136" height="174" rx="8" fill="#334155" stroke="#1e293b" stroke-width="2"/>
+    <!-- Top green power terminal -->
+    <rect x="148" y="34" width="64" height="20" rx="3" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+    <circle cx="164" cy="44" r="3.5" fill="#bbf7d0"/><circle cx="180" cy="44" r="3.5" fill="#bbf7d0"/><circle cx="196" cy="44" r="3.5" fill="#bbf7d0"/>
+    <!-- LEDs -->
+    <rect x="130" y="68" width="100" height="22" rx="4" fill="#1e293b"/>
+    <circle cx="148" cy="79" r="3.5" fill="#22c55e"/><circle cx="166" cy="79" r="3.5" fill="#22c55e"/><circle cx="184" cy="79" r="3.5" fill="#f59e0b"/><circle cx="202" cy="79" r="3.5" fill="#38bdf8"/>
+    <!-- RJ45 Ethernet -->
+    <rect x="132" y="106" width="44" height="44" rx="4" fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
+    <rect x="142" y="116" width="24" height="22" rx="2" fill="#334155"/>
+    <text x="154" y="164" text-anchor="middle" font-family="monospace" font-size="9" fill="#cbd5e1">TCP</text>
+    <!-- DB9 Serial RS485 -->
+    <path d="M188 112 H226 L222 146 H192 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+    <path d="M193 118 H221 L218 140 H196 Z" fill="#1e293b"/>
+    <circle cx="199" cy="126" r="1.6" fill="#e2e8f0"/><circle cx="207" cy="126" r="1.6" fill="#e2e8f0"/><circle cx="215" cy="126" r="1.6" fill="#e2e8f0"/>
+    <circle cx="203" cy="133" r="1.6" fill="#e2e8f0"/><circle cx="211" cy="133" r="1.6" fill="#e2e8f0"/>
+    <text x="207" y="164" text-anchor="middle" font-family="monospace" font-size="9" fill="#cbd5e1">RS485</text>
+    <text x="180" y="196" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">MODBUS GW</text>
+  
+</svg>

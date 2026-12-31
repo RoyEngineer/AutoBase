@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eef1f5"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metalLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="metalCyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="28%" stop-color="#e2e8f0"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="82%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="metalDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="housingWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dce2ea"/>
+    </linearGradient>
+    <linearGradient id="housingGrey" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f4f6"/>
+      <stop offset="55%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9a3412"/>
+      <stop offset="35%" stop-color="#fb923c"/>
+      <stop offset="60%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+    <linearGradient id="blueAnod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="45%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="amberAnod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="55%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="260" rx="12" fill="url(#bg)"/>
+  <ellipse cx="180" cy="224" rx="128" ry="14" fill="url(#shadow)"/>
+  
+    <!-- Coiled industrial shielded cable & stripped multi-conductor cross section -->
+    <!-- Outer grey PUR jacket -->
+    <rect x="44" y="92" width="112" height="64" rx="6" fill="url(#metalLight)" stroke="#475569" stroke-width="1.6"/>
+    <text x="100" y="128" text-anchor="middle" font-size="8" font-weight="700" font-family="monospace" fill="#1e293b">EMC CY 4G2.5</text>
+    <!-- Braided tinned-copper EMC shield section -->
+    <rect x="156" y="98" width="60" height="52" fill="url(#copper)" stroke="#7c2d12" stroke-width="1.2"/>
+    <line x1="164" y1="98" x2="174" y2="150" stroke="#7c2d12" stroke-opacity="0.45" stroke-width="1.2"/><line x1="174" y1="98" x2="164" y2="150" stroke="#fef3c7" stroke-opacity="0.55" stroke-width="1"/><line x1="174" y1="98" x2="184" y2="150" stroke="#7c2d12" stroke-opacity="0.45" stroke-width="1.2"/><line x1="184" y1="98" x2="174" y2="150" stroke="#fef3c7" stroke-opacity="0.55" stroke-width="1"/><line x1="184" y1="98" x2="194" y2="150" stroke="#7c2d12" stroke-opacity="0.45" stroke-width="1.2"/><line x1="194" y1="98" x2="184" y2="150" stroke="#fef3c7" stroke-opacity="0.55" stroke-width="1"/><line x1="194" y1="98" x2="204" y2="150" stroke="#7c2d12" stroke-opacity="0.45" stroke-width="1.2"/><line x1="204" y1="98" x2="194" y2="150" stroke="#fef3c7" stroke-opacity="0.55" stroke-width="1"/><line x1="204" y1="98" x2="214" y2="150" stroke="#7c2d12" stroke-opacity="0.45" stroke-width="1.2"/><line x1="214" y1="98" x2="204" y2="150" stroke="#fef3c7" stroke-opacity="0.55" stroke-width="1"/>
+    <!-- 4 inner cores (Brown, Black, Blue, Green/Yellow PE) -->
+    
+      <rect x="216" y="98" width="64" height="9" rx="2" fill="#78350f" stroke="#451a03" stroke-width="1"/>
+      <rect x="280" y="100" width="26" height="5" rx="1" fill="url(#copper)"/>
+    
+      <rect x="216" y="112" width="64" height="9" rx="2" fill="#1f2937" stroke="#030712" stroke-width="1"/>
+      <rect x="280" y="114" width="26" height="5" rx="1" fill="url(#copper)"/>
+    
+      <rect x="216" y="126" width="64" height="9" rx="2" fill="#0284c7" stroke="#0c4a6e" stroke-width="1"/>
+      <rect x="280" y="128" width="26" height="5" rx="1" fill="url(#copper)"/>
+    
+      <rect x="216" y="140" width="64" height="9" rx="2" fill="#22c55e" stroke="#eab308" stroke-width="1"/>
+      <rect x="280" y="142" width="26" height="5" rx="1" fill="url(#copper)"/>
+    
+    <text x="180" y="188" text-anchor="middle" font-size="8" font-family="monospace" fill="#475569">Control · Servo Drag-Chain · PROFINET Cat.5e</text>
+  
+</svg>

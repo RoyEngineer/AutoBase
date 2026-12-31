@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eef1f5"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metalLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="metalCyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="28%" stop-color="#e2e8f0"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="82%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="metalDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="housingWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dce2ea"/>
+    </linearGradient>
+    <linearGradient id="housingGrey" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f4f6"/>
+      <stop offset="55%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9a3412"/>
+      <stop offset="35%" stop-color="#fb923c"/>
+      <stop offset="60%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+    <linearGradient id="blueAnod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="45%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="260" rx="12" fill="url(#bg)"/>
+  <ellipse cx="180" cy="224" rx="108" ry="14" fill="url(#shadow)"/>
+  
+    <!-- Mounting steel feet -->
+    <rect x="92" y="192" width="176" height="14" rx="3" fill="url(#metalDark)" stroke="#0f172a" stroke-width="1.2"/>
+    <circle cx="108" cy="199" r="3.5" fill="#cbd5e1"/><circle cx="252" cy="199" r="3.5" fill="#cbd5e1"/>
+    <!-- Laminated EI steel core -->
+    <rect x="108" y="68" width="144" height="126" rx="5" fill="url(#metalLight)" stroke="#475569" stroke-width="1.6"/>
+    <line x1="112" y1="78" x2="248" y2="78" stroke="#64748b" stroke-opacity="0.35" stroke-width="1"/><line x1="112" y1="88" x2="248" y2="88" stroke="#64748b" stroke-opacity="0.35" stroke-width="1"/><line x1="112" y1="98" x2="248" y2="98" stroke="#64748b" stroke-opacity="0.35" stroke-width="1"/><line x1="112" y1="108" x2="248" y2="108" stroke="#64748b" stroke-opacity="0.35" stroke-width="1"/><line x1="112" y1="118" x2="248" y2="118" stroke="#64748b" stroke-opacity="0.35" stroke-width="1"/><line x1="112" y1="128" x2="248" y2="128" stroke="#64748b" stroke-opacity="0.35" stroke-width="1"/><line x1="112" y1="138" x2="248" y2="138" stroke="#64748b" stroke-opacity="0.35" stroke-width="1"/><line x1="112" y1="148" x2="248" y2="148" stroke="#64748b" stroke-opacity="0.35" stroke-width="1"/><line x1="112" y1="158" x2="248" y2="158" stroke="#64748b" stroke-opacity="0.35" stroke-width="1"/><line x1="112" y1="168" x2="248" y2="168" stroke="#64748b" stroke-opacity="0.35" stroke-width="1"/><line x1="112" y1="178" x2="248" y2="178" stroke="#64748b" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Copper coil window -->
+    <rect x="132" y="88" width="96" height="86" rx="6" fill="url(#copper)" stroke="#7c2d12" stroke-width="1.2"/>
+    <rect x="142" y="96" width="76" height="70" rx="3" fill="#fff7ed" fill-opacity="0.18"/>
+    <text x="180" y="128" text-anchor="middle" font-size="9" font-weight="700" font-family="monospace" fill="#431407">400V / 24VAC</text>
+    <text x="180" y="142" text-anchor="middle" font-size="8" font-family="monospace" fill="#7c2d12">500 VA · 50Hz</text>
+    <!-- Top insulated terminal block -->
+    <rect x="114" y="42" width="132" height="28" rx="4" fill="url(#metalDark)" stroke="#0f172a" stroke-width="1.2"/>
+    <circle cx="132" cy="56" r="5.5" fill="url(#metalLight)" stroke="#0f172a" stroke-width="1"/><circle cx="156" cy="56" r="5.5" fill="url(#metalLight)" stroke="#0f172a" stroke-width="1"/><circle cx="180" cy="56" r="5.5" fill="url(#metalLight)" stroke="#0f172a" stroke-width="1"/><circle cx="204" cy="56" r="5.5" fill="url(#metalLight)" stroke="#0f172a" stroke-width="1"/><circle cx="228" cy="56" r="5.5" fill="url(#metalLight)" stroke="#0f172a" stroke-width="1"/>
+    <line x1="144" y1="42" x2="144" y2="70" stroke="#64748b" stroke-width="1"/>
+    <line x1="168" y1="42" x2="168" y2="70" stroke="#64748b" stroke-width="1"/>
+    <line x1="192" y1="42" x2="192" y2="70" stroke="#64748b" stroke-width="1"/>
+    <line x1="216" y1="42" x2="216" y2="70" stroke="#64748b" stroke-width="1"/>
+  
+</svg>

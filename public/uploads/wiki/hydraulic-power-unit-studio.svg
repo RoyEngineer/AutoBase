@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eef1f5"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metalLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="metalCyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="28%" stop-color="#e2e8f0"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="82%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="metalDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="housingWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dce2ea"/>
+    </linearGradient>
+    <linearGradient id="housingGrey" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f4f6"/>
+      <stop offset="55%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9a3412"/>
+      <stop offset="35%" stop-color="#fb923c"/>
+      <stop offset="60%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+    <linearGradient id="blueAnod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="45%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="amberAnod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="55%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="260" rx="12" fill="url(#bg)"/>
+  <ellipse cx="180" cy="224" rx="122" ry="14" fill="url(#shadow)"/>
+  
+    <!-- Steel oil reservoir tank -->
+    <rect x="72" y="114" width="216" height="96" rx="8" fill="url(#metalDark)" stroke="#0f172a" stroke-width="1.8"/>
+    <rect x="86" y="128" width="188" height="68" rx="4" fill="#1e293b"/>
+    <!-- Oil sight glass -->
+    <rect x="98" y="142" width="12" height="44" rx="4" fill="#fef08a" stroke="#64748b" stroke-width="1"/>
+    <rect x="100" y="158" width="8" height="26" rx="2" fill="#d97706"/>
+    <!-- Electric drive motor on top left -->
+    <rect x="86" y="54" width="96" height="60" rx="8" fill="url(#blueAnod)" stroke="#0c4a6e" stroke-width="1.6"/>
+    <line x1="94" y1="68" x2="174" y2="68" stroke="#0c4a6e" stroke-opacity="0.5" stroke-width="2"/><line x1="94" y1="78" x2="174" y2="78" stroke="#0c4a6e" stroke-opacity="0.5" stroke-width="2"/><line x1="94" y1="88" x2="174" y2="88" stroke="#0c4a6e" stroke-opacity="0.5" stroke-width="2"/><line x1="94" y1="98" x2="174" y2="98" stroke="#0c4a6e" stroke-opacity="0.5" stroke-width="2"/>
+    <!-- Vertical manifold block + pressure gauge + P/T ports -->
+    <rect x="208" y="68" width="58" height="46" rx="4" fill="url(#metalLight)" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="237" cy="48" r="18" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+    <line x1="237" y1="48" x2="246" y2="39" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
+    <text x="180" y="168" text-anchor="middle" font-size="9" font-weight="700" font-family="monospace" fill="#cbd5e1">HPU · 210 bar · 60L</text>
+  
+</svg>

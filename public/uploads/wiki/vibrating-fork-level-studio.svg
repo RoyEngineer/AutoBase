@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eef1f5"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metalLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="metalCyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="28%" stop-color="#e2e8f0"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="82%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="metalDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="housingWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dce2ea"/>
+    </linearGradient>
+    <linearGradient id="housingGrey" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f4f6"/>
+      <stop offset="55%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9a3412"/>
+      <stop offset="35%" stop-color="#fb923c"/>
+      <stop offset="60%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+    <linearGradient id="blueAnod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="45%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="260" rx="12" fill="url(#bg)"/>
+  <ellipse cx="180" cy="224" rx="84" ry="14" fill="url(#shadow)"/>
+  
+    <!-- Twin stainless steel tuning fork tines -->
+    <rect x="158" y="138" width="12" height="74" rx="5" fill="url(#metalCyl)" stroke="#475569" stroke-width="1"/>
+    <rect x="190" y="138" width="12" height="74" rx="5" fill="url(#metalCyl)" stroke="#475569" stroke-width="1"/>
+    <path d="M158 144 Q180 128 202 144" fill="url(#metalCyl)" stroke="#475569" stroke-width="1"/>
+    <!-- Hex process connection G1 -->
+    <rect x="148" y="112" width="64" height="22" rx="3" fill="url(#metalLight)" stroke="#475569" stroke-width="1.2"/>
+    <line x1="168" y1="112" x2="168" y2="134" stroke="#64748b" stroke-width="1"/>
+    <line x1="192" y1="112" x2="192" y2="134" stroke="#64748b" stroke-width="1"/>
+    <rect x="154" y="134" width="52" height="10" rx="1" fill="url(#metalCyl)" stroke="#64748b" stroke-width="0.8"/>
+    <!-- Blue anodized IP67 housing head -->
+    <rect x="140" y="54" width="80" height="58" rx="9" fill="url(#blueAnod)" stroke="#0c4a6e" stroke-width="1.4"/>
+    <ellipse cx="180" cy="54" rx="40" ry="7" fill="#38bdf8" stroke="#0c4a6e" stroke-width="1"/>
+    <circle cx="180" cy="83" r="16" fill="url(#screen)" stroke="#bae6fd" stroke-width="1.2"/>
+    <circle cx="180" cy="83" r="5" fill="#22c55e"/>
+    <!-- M12 side connector -->
+    <rect x="220" y="75" width="24" height="16" rx="3" fill="url(#metalCyl)" stroke="#475569" stroke-width="1"/>
+    <rect x="244" y="77" width="8" height="12" rx="1" fill="#0f172a"/>
+  
+</svg>
