@@ -23,8 +23,9 @@ import { SystemWiringLibrary } from './tools/SystemWiringLibrary';
 import { AdvancedCalculators } from './tools/AdvancedCalculators';
 import { ReferenceCheatSheets } from './tools/ReferenceCheatSheets';
 import { VfdFaultLookup } from './tools/VfdFaultLookup';
+import { SelectionWizard } from './tools/SelectionWizard';
 
-type ToolsSubTab = 'calculators' | 'wiring' | 'cheatsheets' | 'faults' | 'decoder';
+type ToolsSubTab = 'calculators' | 'wizard' | 'wiring' | 'cheatsheets' | 'faults' | 'decoder';
 
 interface ToolsViewProps {
   catalogModels: CatalogModel[];
@@ -108,13 +109,14 @@ export function ToolsView({
         <div className="min-w-0">
           <h2 className="text-2xl font-semibold tracking-tight">Công cụ Kỹ sư</h2>
           <p className="text-sm mt-1" style={{ color: 'var(--text-muted)' }}>
-            6 máy tính kỹ thuật · 12 mạch đấu nối · 4 bảng tra nhanh · Tra mã lỗi VFD · Giải mã 31 dòng mã hàng
+            6 máy tính · Chọn thiết bị 3 mức giá · 12 mạch đấu nối · 4 bảng tra · Mã lỗi VFD · Giải mã 31 dòng mã
           </p>
         </div>
 
         <div className="inline-flex max-w-full overflow-x-auto scrollbar-none p-1 rounded-lg border w-fit shrink-0" style={{ backgroundColor: 'var(--bg-inset)', borderColor: 'var(--border-subtle)' }}>
           {[
             { id: 'calculators' as ToolsSubTab, label: 'Máy tính' },
+            { id: 'wizard' as ToolsSubTab, label: 'Chọn thiết bị' },
             { id: 'wiring' as ToolsSubTab, label: 'Mạch đấu nối' },
             { id: 'cheatsheets' as ToolsSubTab, label: 'Bảng tra' },
             { id: 'faults' as ToolsSubTab, label: 'Mã lỗi VFD' },
@@ -126,7 +128,7 @@ export function ToolsView({
                 key={t.id}
                 type="button"
                 onClick={() => setSubTab(t.id)}
-                className="px-3 py-1.5 rounded-md text-xs font-medium cursor-pointer transition-all whitespace-nowrap shrink-0"
+                className="px-2.5 py-1.5 rounded-md text-xs font-medium cursor-pointer transition-all whitespace-nowrap shrink-0"
                 style={{
                   backgroundColor: active ? 'var(--bg-surface)' : 'transparent',
                   color: active ? 'var(--text-primary)' : 'var(--text-muted)',
@@ -492,6 +494,16 @@ export function ToolsView({
             onOpenModel={onOpenModel}
           />
         </div>
+      )}
+
+      {/* === TAB 1B: 3-TIER SELECTION WIZARD === */}
+      {subTab === 'wizard' && (
+        <SelectionWizard
+          catalogModels={catalogModels}
+          bomModelIds={bomModelIds}
+          onAddToBom={onAddToBom}
+          onOpenModel={onOpenModel}
+        />
       )}
 
       {/* === TAB 2: SYSTEM WIRING LIBRARY === */}

@@ -755,3 +755,37 @@ test('AutoBase v7.1 Part 2: VFD Fault Code Lookup (6 major brands & accent-free 
   assert.ok(searchVfdFaults('cham dat', 'all', 'all').length >= 4);
   assert.ok(searchVfdFaults('STO', 'all', 'all').length >= 3);
 });
+
+test('AutoBase v7.2 Part 3: 3-tier Selection Wizard (8 scenarios & custom 3-tier comparison)', async () => {
+  assert.ok(
+    fs.existsSync(path.join(ROOT, 'src', 'components', 'tools', 'SelectionWizard.tsx')),
+    'Missing SelectionWizard.tsx',
+  );
+  const catalog = JSON.parse(
+    fs.readFileSync(path.join(ROOT, 'public', 'data', 'catalog-models.json'), 'utf8'),
+  );
+  const {
+    WIZARD_SCENARIOS,
+    buildThreeTierComparison,
+  } = await loadTsModule('src/utils/selectionWizard.ts');
+
+  assert.equal(WIZARD_SCENARIOS.length, 8);
+  for (const sc of WIZARD_SCENARIOS) {
+    assert.ok(sc.slots.length >= 3, `Expected >=3 slots for scenario ${sc.id}`);
+    for (const slot of sc.slots) {
+      const res = buildThreeTierComparison(catalog.models, slot.deviceId, slot.keyword, 1);
+      assert.ok(res.premium.length >= 1, `Missing premium for ${sc.id}:${slot.deviceId}`);
+      assert.ok(res.balanced.length >= 1, `Missing balanced for ${sc.id}:${slot.deviceId}`);
+      assert.ok(res.economy.length >= 1, `Missing economy for ${sc.id}:${slot.deviceId}`);
+    }
+  }
+
+  const vfdRes = buildThreeTierComparison(catalog.models, 'vfd', '15kw', 2);
+  assert.ok(vfdRes.premium.length >= 1 && vfdRes.balanced.length >= 1 && vfdRes.economy.length >= 1);
+  const psuRes = buildThreeTierComparison(catalog.models, 'psu-24v', '240w', 2);
+  assert.ok(psuRes.balanced.some((m) => m.brandId === 'meanwell'));
+  assert.ok(psuRes.economy.some((m) => m.brandId === 'mornsun'));
+  const swRes = buildThreeTierComparison(catalog.models, 'industrial-switch', '', 2);
+  assert.ok(swRes.balanced.some((m) => m.brandId === 'moxa'));
+  assert.ok(swRes.economy.some((m) => m.brandId === '3onedata'));
+});
