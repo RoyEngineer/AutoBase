@@ -37,6 +37,12 @@ function normalizeGalleryData(raw: Partial<GalleryData>): GalleryData {
 }
 
 export async function checkLocalApi(): Promise<boolean> {
+  if (typeof window !== 'undefined') {
+    const host = window.location.hostname;
+    if (host !== 'localhost' && host !== '127.0.0.1' && host !== '[::1]') {
+      return false;
+    }
+  }
   try {
     const controller = new AbortController();
     const timer = window.setTimeout(() => controller.abort(), 1200);
