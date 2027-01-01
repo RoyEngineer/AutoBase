@@ -40,9 +40,7 @@ interface HeaderProps {
 export function Header({
   activeTab,
   onTabChange,
-  deviceCount,
   bomCount = 0,
-  masteredCount = 0,
   onOpenBom,
   onOpenShortcuts,
   theme,
@@ -63,7 +61,6 @@ export function Header({
     { id: 'compare', label: 'So sánh' },
     { id: 'panel', label: 'Tủ điện' },
     { id: 'tools', label: 'Công cụ' },
-    { id: 'quiz', label: 'Luyện tập' },
   ];
 
   return (
@@ -120,15 +117,6 @@ export function Header({
                   }}
                 >
                   <span>{item.label}</span>
-                  {item.id === 'quiz' && masteredCount > 0 && (
-                    <span
-                      className="hidden 2xl:inline-block font-mono-tech text-[10px] px-1.5 py-0.5 rounded-full leading-none"
-                      style={{ backgroundColor: 'var(--bg-inset)', color: 'var(--text-muted)' }}
-                      title={`Đã nắm vững ${masteredCount}/${deviceCount} thiết bị`}
-                    >
-                      {masteredCount}/{deviceCount}
-                    </span>
-                  )}
                 </button>
               );
             })}

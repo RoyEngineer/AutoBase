@@ -10,7 +10,7 @@ const GROUPS = [
     title: 'Điều hướng nhanh',
     items: [
       { keys: ['Ctrl', 'K'], alt: '/', desc: 'Mở tìm kiếm & bảng lệnh nhanh (Command Palette)' },
-      { keys: ['Alt', '1–7'], desc: 'Chuyển nhanh tab: Từ điển, Lưới ảnh, Hãng, So sánh, Tủ điện, Công cụ, Luyện tập' },
+      { keys: ['Alt', '1–6'], desc: 'Chuyển nhanh tab: Từ điển, Lưới ảnh, Hãng, So sánh, Tủ điện, Công cụ' },
       { keys: ['B'], desc: 'Mở / đóng bảng dự toán vật tư (BOM)' },
       { keys: ['?'], desc: 'Mở bảng hướng dẫn phím tắt' },
     ],

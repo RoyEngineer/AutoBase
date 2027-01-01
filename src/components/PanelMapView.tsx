@@ -15,6 +15,8 @@ import { CATEGORY_MAP } from '../constants/taxonomy';
 import { DefaultCabinetSvg } from './visuals/DefaultCabinetSvg';
 import { MccCabinetSvg } from './visuals/MccCabinetSvg';
 import { PlcSafetyCabinetSvg } from './visuals/PlcSafetyCabinetSvg';
+import { PidWaterStationSvg } from './visuals/PidWaterStationSvg';
+import { RobotPackagingCellSvg } from './visuals/RobotPackagingCellSvg';
 import { IecSymbolSvg } from './visuals/IecSymbolSvg';
 import { WiringDiagramSvg } from './visuals/WiringDiagramSvg';
 import { uploadAsset } from '../services/storage';
@@ -373,6 +375,10 @@ export function PanelMapView({
               <MccCabinetSvg />
             ) : activePanel.id === 'panel-plc-safety-03' ? (
               <PlcSafetyCabinetSvg />
+            ) : activePanel.id === 'panel-pid-water-04' ? (
+              <PidWaterStationSvg />
+            ) : activePanel.id === 'panel-robot-cell-05' ? (
+              <RobotPackagingCellSvg />
             ) : (
               <DefaultCabinetSvg />
             )}

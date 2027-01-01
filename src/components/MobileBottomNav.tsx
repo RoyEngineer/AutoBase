@@ -4,7 +4,6 @@ import {
   Building2,
   ClipboardList,
   GitCompareArrows,
-  GraduationCap,
   HelpCircle,
   LayoutGrid,
   MoreHorizontal,
@@ -22,7 +21,7 @@ interface MobileBottomNavProps {
   onOpenShortcuts?: () => void;
 }
 
-const MORE_TABS: ActiveTab[] = ['gallery', 'global', 'compare', 'panel'];
+const MORE_TABS: ActiveTab[] = ['gallery', 'global', 'compare'];
 
 export function MobileBottomNav({
   activeTab,
@@ -48,7 +47,7 @@ export function MobileBottomNav({
   const items: Array<{ id: ActiveTab | 'bom' | 'more'; label: string; icon: typeof BookOpen }> = [
     { id: 'dictionary', label: 'Từ điển', icon: BookOpen },
     { id: 'tools', label: 'Công cụ', icon: Wrench },
-    { id: 'quiz', label: 'Luyện tập', icon: GraduationCap },
+    { id: 'panel', label: 'Tủ điện', icon: Server },
     { id: 'bom', label: 'BOM', icon: ClipboardList },
     { id: 'more', label: 'Khác', icon: MoreHorizontal },
   ];
@@ -62,7 +61,6 @@ export function MobileBottomNav({
     { id: 'gallery', label: 'Lưới ảnh', desc: 'Duyệt nhanh toàn bộ hình ảnh thiết bị', icon: LayoutGrid },
     { id: 'global', label: 'Hãng toàn cầu', desc: 'Danh mục theo hãng & khu vực', icon: Building2 },
     { id: 'compare', label: 'So sánh', desc: 'Đặt 2 thiết bị cạnh nhau để đối chiếu', icon: GitCompareArrows },
-    { id: 'panel', label: 'Tủ điện', desc: 'Sơ đồ tủ công nghiệp tương tác', icon: Server },
     ...(onOpenShortcuts
       ? [{ id: 'shortcuts' as const, label: 'Phím tắt', desc: 'Xem hướng dẫn thao tác nhanh', icon: HelpCircle }]
       : []),

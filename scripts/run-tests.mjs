@@ -570,7 +570,6 @@ test('AutoBase v6.0 advanced calculators, Icu matching & Quiz/Multi-BOM files', 
   assert.ok(csv.includes('Tủ Bơm A'));
 
   // New v6.0 components exist
-  assert.ok(fs.existsSync(path.join(ROOT, 'src', 'components', 'QuizView.tsx')));
   assert.ok(fs.existsSync(path.join(ROOT, 'src', 'components', 'tools', 'AdvancedCalculators.tsx')));
   assert.ok(fs.existsSync(path.join(ROOT, 'src', 'components', 'ShortcutsModal.tsx')));
   assert.ok(fs.existsSync(path.join(ROOT, 'src', 'components', 'MobileBottomNav.tsx')));
@@ -788,4 +787,28 @@ test('AutoBase v7.2 Part 3: 3-tier Selection Wizard (8 scenarios & custom 3-tier
   const swRes = buildThreeTierComparison(catalog.models, 'industrial-switch', '', 2);
   assert.ok(swRes.balanced.some((m) => m.brandId === 'moxa'));
   assert.ok(swRes.economy.some((m) => m.brandId === '3onedata'));
+});
+
+test('AutoBase v7.3 Part 4: 5 interactive maps (P&ID + Robot Cell) & pure reference mode (no Quiz)', () => {
+  assert.ok(
+    !fs.existsSync(path.join(ROOT, 'src', 'components', 'QuizView.tsx')),
+    'QuizView.tsx should be removed in pure reference mode',
+  );
+  const gallery = JSON.parse(
+    fs.readFileSync(path.join(ROOT, 'public', 'data', 'gallery-data.json'), 'utf8'),
+  );
+  assert.ok(gallery.panels.length >= 5, `Expected >=5 interactive maps, got ${gallery.panels.length}`);
+  const pid = gallery.panels.find((p) => p.id === 'panel-pid-water-04');
+  const rob = gallery.panels.find((p) => p.id === 'panel-robot-cell-05');
+  assert.ok(pid && pid.hotspots.length >= 10);
+  assert.ok(rob && rob.hotspots.length >= 11);
+
+  const devIds = new Set(gallery.devices.map((d) => d.id));
+  for (const panel of gallery.panels) {
+    for (const hs of panel.hotspots) {
+      assert.ok(devIds.has(hs.deviceId), `Invalid deviceId ${hs.deviceId} in panel ${panel.id}`);
+    }
+  }
+  assert.ok(fs.existsSync(path.join(ROOT, 'src', 'components', 'visuals', 'PidWaterStationSvg.tsx')));
+  assert.ok(fs.existsSync(path.join(ROOT, 'src', 'components', 'visuals', 'RobotPackagingCellSvg.tsx')));
 });

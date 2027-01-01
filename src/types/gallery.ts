@@ -248,7 +248,7 @@ export interface WikiImageCandidate {
 
 export type StorageMode = 'local-dev' | 'static-localstorage' | 'static-readonly';
 
-export type ActiveTab = 'gallery' | 'dictionary' | 'global' | 'compare' | 'panel' | 'tools' | 'quiz';
+export type ActiveTab = 'gallery' | 'dictionary' | 'global' | 'compare' | 'panel' | 'tools';
 
 export interface BomItem {
   id: string;

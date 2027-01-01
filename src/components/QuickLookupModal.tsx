@@ -7,7 +7,6 @@ import {
   CornerDownLeft,
   Cpu,
   GitCompareArrows,
-  GraduationCap,
   Layers,
   LayoutGrid,
   Search,
@@ -97,8 +96,7 @@ export function QuickLookupModal({
     if (onNavigateTab) {
       cmds.push(
         { id: 'cmd-tools', title: 'Công cụ: 6 máy tính & Mạch đấu nối', subtitle: 'Động cơ, 4–20mA, PSU 24V, sụt áp cáp, tỏa nhiệt tủ, khí nén', keywords: 'cong cu may tinh tool calculator analog motor psu cap nhiet khi nen', badge: 'LỆNH', icon: Wrench, run: () => onNavigateTab('tools') },
-        { id: 'cmd-quiz', title: 'Luyện tập Kỹ sư (Quiz)', subtitle: 'Nhìn ảnh đoán thiết bị, IEC/P&ID, tình huống thực tế', keywords: 'luyen tap quiz trac nghiem hoc kiem tra', badge: 'LỆNH', icon: GraduationCap, run: () => onNavigateTab('quiz') },
-        { id: 'cmd-panel', title: 'Sơ đồ Tủ điện mẫu (3 tủ)', subtitle: 'Tủ điều khiển chính, MCC/VFD, PLC/Safety PL e', keywords: 'tu dien panel map mcc plc safety', badge: 'LỆNH', icon: LayoutGrid, run: () => onNavigateTab('panel') },
+        { id: 'cmd-panel', title: 'Sơ đồ Tủ điện & Hiện trường (5 bản đồ)', subtitle: 'Tủ chính, MCC/VFD, PLC/Safety, P&ID Xử lý nước, Cell Cobot/Vision', keywords: 'tu dien panel map mcc plc safety pid water robot cobot vision', badge: 'LỆNH', icon: LayoutGrid, run: () => onNavigateTab('panel') },
         { id: 'cmd-compare', title: 'So sánh 2 thiết bị', subtitle: 'Đặt cạnh thông số, nguyên lý & ký hiệu IEC', keywords: 'so sanh compare diff', badge: 'LỆNH', icon: GitCompareArrows, run: () => onNavigateTab('compare') },
       );
     }
@@ -323,7 +321,7 @@ export function QuickLookupModal({
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder={`Tìm ${catalogModels.length.toLocaleString('vi-VN')} mã model, ${devices.length} thiết bị, hãng hoặc gõ lệnh (bom, quiz, may tinh)...`}
+            placeholder={`Tìm ${catalogModels.length.toLocaleString('vi-VN')} mã model, ${devices.length} thiết bị, hãng hoặc gõ lệnh (bom, may tinh, so sanh, tu dien)...`}
             className="flex-1 bg-transparent outline-none text-sm"
             style={{ color: 'var(--text-primary)' }}
           />

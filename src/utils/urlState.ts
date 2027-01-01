@@ -11,7 +11,7 @@ export interface AppUrlState {
   right?: string;
 }
 
-const VALID_TABS = new Set<ActiveTab>(['dictionary', 'gallery', 'global', 'compare', 'panel', 'tools', 'quiz']);
+const VALID_TABS = new Set<ActiveTab>(['dictionary', 'gallery', 'global', 'compare', 'panel', 'tools']);
 const VALID_SUBS = new Set<DictHashSubTab>(['pokedex', 'models', 'terms', 'codes']);
 
 export function parseHashState(rawHash?: string): AppUrlState {

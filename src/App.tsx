@@ -35,7 +35,6 @@ const GlobalCatalogView = lazy(() => import('./components/GlobalCatalogView').th
 const CompareView = lazy(() => import('./components/CompareView').then((m) => ({ default: m.CompareView })));
 const PanelMapView = lazy(() => import('./components/PanelMapView').then((m) => ({ default: m.PanelMapView })));
 const ToolsView = lazy(() => import('./components/ToolsView').then((m) => ({ default: m.ToolsView })));
-const QuizView = lazy(() => import('./components/QuizView').then((m) => ({ default: m.QuizView })));
 const BomDrawer = lazy(() => import('./components/BomDrawer').then((m) => ({ default: m.BomDrawer })));
 const ShortcutsModal = lazy(() => import('./components/ShortcutsModal').then((m) => ({ default: m.ShortcutsModal })));
 const DeviceDetailModal = lazy(() => import('./components/DeviceDetailModal').then((m) => ({ default: m.DeviceDetailModal })));
@@ -251,7 +250,6 @@ export default function App() {
       '4': 'compare',
       '5': 'panel',
       '6': 'tools',
-      '7': 'quiz',
     };
     const onKey = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
@@ -754,10 +752,6 @@ export default function App() {
   const selectedDevice = selectedDeviceId
     ? data.devices.find((d) => d.id === selectedDeviceId) || null
     : null;
-  const masteredCount = useMemo(
-    () => data.devices.filter((d) => d.mastery === 'mastered').length,
-    [data.devices],
-  );
 
   return (
     <div className="min-h-screen flex flex-col">
@@ -771,7 +765,6 @@ export default function App() {
         compareCount={compareIds.length}
         panelCount={data.panels.length}
         bomCount={bomItems.length}
-        masteredCount={masteredCount}
         onOpenBom={() => setShowBomDrawer(true)}
         onOpenShortcuts={() => setShowShortcuts(true)}
         theme={theme}
@@ -867,12 +860,6 @@ export default function App() {
                 bomModelIds={bomModelIds}
                 onAddToBom={handleAddToBom}
                 onOpenModel={handleOpenModelInDex}
-              />
-            ) : activeTab === 'quiz' ? (
-              <QuizView
-                devices={data.devices}
-                onOpenDevice={(d) => setSelectedDeviceId(d.id)}
-                onChangeMastery={handleChangeMastery}
               />
             ) : (
               <PanelMapView

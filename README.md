@@ -4,7 +4,7 @@ Phát triển bởi **[@RoyEngineer](https://github.com/RoyEngineer)** · Repo: 
 
 Kho từ điển và bộ công cụ kỹ sư tự động hóa công nghiệp (giao diện tiếng Việt, Light & Dark mode, tối ưu Desktop & Mobile).
 
-## Quy mô hiện tại (v7.2 — Phần 3)
+## Quy mô hiện tại (v7.3 — Thuần tra cứu & Hoàn thiện trọn bộ)
 - **129 loại thiết bị** công nghiệp (100% có hình ảnh/minh họa kỹ thuật)
 - **103 hãng toàn cầu** (Đức, Nhật, Mỹ, Pháp, Thụy Sĩ, Hàn, Đài Loan, **20 hãng Trung Quốc đại lục**)
 - **1.528 mẫu mã / order code** (có đề xuất thay thế chéo khác hãng theo thông số & Icu)
@@ -15,7 +15,7 @@ Kho từ điển và bộ công cụ kỹ sư tự động hóa công nghiệp (
 - **4 bảng tra nhanh ngoài xưởng** (Motor 3P 380V, IP/IK/NEMA, Mã màu dây IEC vs UL & M12, Chống cháy nổ ATEX/IECEx)
 - **6 máy tính kỹ thuật** (Động cơ, Analog 4–20mA + NAMUR NE 43, Nguồn 24VDC, Sụt áp cáp IEC, Tỏa nhiệt tủ IEC 60890, Khí nén)
 - **31 quy tắc giải mã mã đặt hàng** (Schneider, Siemens, ABB, Mitsubishi, Omron, SMC, AirTAC, Mean Well, UR, INVT, Inovance, Xinje, Leadshine, Hikrobot, Estun, Dobot, JAKA, AUBO, Delixi, Mornsun, Supmea, 3onedata)
-- **3 sơ đồ tủ điện tương tác**, **BOM đa dự án** (xuất CSV/Markdown), và **Luyện tập Kỹ sư** (3 chế độ quiz + phím tắt `1–4` / `Enter`)
+- **5 sơ đồ tương tác (54 điểm gắn thiết bị)**: 3 tủ điện công nghiệp + **P&ID Trạm bơm & Xử lý nước (ISA-5.1)** + **Cell Đóng gói & Cobot / Vision (ISO/TS 15066)**, cùng **BOM đa dự án** (xuất CSV/Markdown)
 
 ## Chạy local
 ```bash
